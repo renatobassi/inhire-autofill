@@ -178,7 +178,11 @@ function attachResume(file) {
       resolve(false);
     }, 2000);
     function onMessage(event) {
-      if (event.source !== window || event.data?.type !== "inhire-autofill-resume-done") return;
+      if (
+        event.origin !== window.location.origin ||
+        event.source !== window ||
+        event.data?.type !== "inhire-autofill-resume-done"
+      ) return;
       clearTimeout(timer);
       window.removeEventListener("message", onMessage);
       resolve(event.data.ok === true);
@@ -189,7 +193,7 @@ function attachResume(file) {
       name: file.name,
       mime: file.mime,
       bytes: file.bytes
-    }, "*");
+    }, window.location.origin);
   });
 }
 

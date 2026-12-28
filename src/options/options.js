@@ -1,4 +1,5 @@
 const STORAGE_KEY = "profile";
+const CONSENT_VERSION = "2026-12-28";
 const MAX_RESUME_BYTES = 6 * 1024 * 1024;
 const form = document.querySelector("#profile");
 const status = document.querySelector("#status");
@@ -116,6 +117,29 @@ resumeClear.addEventListener("click", () => {
   showResume();
 });
 
+function resetForm() {
+  form.reset();
+  savedResume = null;
+  dropResume = false;
+  showResume();
+  syncExtras();
+}
+
+document.querySelector("#profile-clear").addEventListener("click", async () => {
+  const confirmed = window.confirm(
+    "Apagar o perfil salvo neste Chrome? Esta ação não pode ser desfeita."
+  );
+  if (!confirmed) return;
+  try {
+    await chrome.storage.local.remove(STORAGE_KEY);
+  } catch {
+    status.textContent = "Não consegui apagar o perfil neste Chrome.";
+    return;
+  }
+  resetForm();
+  status.textContent = "Perfil apagado deste Chrome.";
+});
+
 function syncExtras() {
   document.querySelector("#document-extra").hidden = !form.elements.notBrazilian.checked;
   document.querySelector("#referral-email").hidden = form.elements.indication.value !== "yes";
@@ -160,6 +184,8 @@ form.addEventListener("submit", async (event) => {
     profile.resumeType = savedResume.type;
     profile.resumeData = savedResume.data;
   }
+  profile.consentVersion = CONSENT_VERSION;
+  profile.consentAt = new Date().toISOString();
   try {
     await chrome.storage.local.set({ [STORAGE_KEY]: profile });
   } catch {

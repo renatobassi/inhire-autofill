@@ -107,6 +107,12 @@ button {
   border: 1px solid #0f766e;
 }
 
+#profile-clear {
+  background: #fff;
+  color: #9f1239;
+  border: 1px solid #9f1239;
+}
+
 .check {
   display: flex;
   align-items: center;

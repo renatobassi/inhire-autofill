@@ -49,6 +49,7 @@
             <label><input type="radio" name="indication" value="yes" /> Sim</label>
             <div id="referral-email" hidden>
               <label>E-mail de quem indicou <input name="referralEmail" type="email" placeholder="quem-me-indicou@empresa.com" /></label>
+              <p class="hint">Informe só o e-mail de quem autorizou a indicação.</p>
             </div>
           </fieldset>
         </div>
@@ -111,6 +112,7 @@
           <span>Salvo neste Chrome, só para preencher as etapas Information e Diversity no InHire. Nada disso é enviado a um servidor.</span>
         </label>
         <button type="submit">Salvar</button>
+        <button id="profile-clear" type="button">Apagar perfil</button>
         <p id="status" role="status"></p>
         <p class="privacy"><a href="../../privacy.html">Política de privacidade</a></p>
       </form>
