@@ -1,6 +1,6 @@
 # PRD — InHire Autofill
 
-Status: V0 aceito para uso local no Chrome.
+Status: publicado na Chrome Web Store (v0.2.3, 02/10/2026). O site público é `https://inhire-autofill.vercel.app/`.
 
 A fonte de comportamento é este arquivo. O que ainda não foi feito está em [BACKLOG.md](BACKLOG.md).
 
@@ -23,7 +23,6 @@ O cadastro só grava o perfil depois que a pessoa marca que ele fica neste Chrom
 - Aceite da privacidade da vaga e envio do formulário.
 - reCAPTCHA. A página pode pedi-lo ao receber o currículo.
 - Conta, servidor e outros computadores.
-- Publicação na Chrome Web Store. O print da ficha está em `store/screenshot-como-funciona.jpg`. A política em `privacy.html` ainda precisa de um endereço público, no site da Jeditech.
 
 ## Stakeholders
 
@@ -32,7 +31,7 @@ O cadastro só grava o perfil depois que a pessoa marca que ele fica neste Chrom
 | Pessoa que se candidata | Preencher os campos repetidos sem reenviar o perfil a um servidor. |
 | Quem mantém a extensão | Escopo fechado neste arquivo e pendências só no backlog. |
 | InHire | Produto de terceiro. O formulário, o reCAPTCHA e o envio da vaga não são nossos. |
-| Chrome Web Store | Canal futuro. A ficha depende da política hospedada. |
+| Chrome Web Store | Canal de instalação. A ficha usa a política em `https://inhire-autofill.vercel.app/privacy.html`. |
 
 ## Casos de uso
 
@@ -77,11 +76,11 @@ Suporte: não há conta nem canal de atendimento. A pessoa confere os campos ant
 
 O V0 não tem meta numérica. O sinal de pronto é o critério ainda aberto: conferir os dois botões numa vaga real.
 
-A extensão não é uma página indexável. Métrica de busca só passa a existir quando `privacy.html` tiver URL pública. O que já foi avaliado está em [SEO.md](SEO.md).
+A extensão não é uma página indexável. O site público é `https://inhire-autofill.vercel.app/`, com a política em `/privacy.html`. O que já foi avaliado está em [SEO.md](SEO.md).
 
 ## Cronograma
 
-O V0 foi definido e implementado em 24 e 25 de setembro de 2026. O detalhe está no histórico. Os marcos seguintes estão no backlog: conferir numa vaga real e publicar na Chrome Web Store.
+O V0 foi definido e implementado em 24 e 25 de setembro de 2026. A extensão foi publicada na Chrome Web Store em 02/10/2026. O marco ainda aberto é conferir o preenchimento numa vaga real, no Chrome.
 
 ## Decisões
 
@@ -111,3 +110,5 @@ O V0 foi definido e implementado em 24 e 25 de setembro de 2026. O detalhe está
 | 2026-09-25 | PRD reorganizado no formato de propósito, escopo, stakeholders, casos de uso, requisitos, fluxo, liberação e métricas. |
 | 2026-09-29 | Cadastro em Informações e Diversidade. Preenchimento de não brasileiro, modelo da vaga, indicação e das três listas novas da Diversity. |
 | 2026-09-29 | A identidade de gênero passa a ser escolhida no menu que a pergunta abre, sem usar a busca de outro campo. |
+| 2026-10-02 | Extensão publicada na Chrome Web Store, v0.2.3. Política em `https://inhire-autofill.vercel.app/privacy.html`. |
+| 2026-12-28 | Site público com página inicial em `index.html`. |

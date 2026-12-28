@@ -2,7 +2,7 @@
 
 Extensão Chrome (Manifest V3) que guarda um perfil neste navegador e preenche as etapas Information e Diversity das vagas em `*.inhire.app` quando a pessoa pede.
 
-Status: V0 para uso local. Ainda não está na Chrome Web Store.
+Publicada na Chrome Web Store em 02/10/2026 (v0.2.3): [InHire Autofill](https://chromewebstore.google.com/detail/inhire-autofill/mfhnebhmjainjpakfjbhhmjikngkigkp). Site: [https://inhire-autofill.vercel.app/](https://inhire-autofill.vercel.app/).
 
 O comportamento fechado está em [docs/PRD.md](docs/PRD.md). Este arquivo é a porta de entrada do repositório.
 
@@ -10,27 +10,32 @@ O comportamento fechado está em [docs/PRD.md](docs/PRD.md). Este arquivo é a p
 
 Quem se candidata no próprio Chrome e repete os mesmos campos em cada vaga do InHire.
 
-## O que entra no V0
+## O que entra
 
 - Perfil salvo só neste Chrome, depois de confirmar que nada é enviado a um servidor.
 - Preenchimento só no clique: botão flutuante na página ou botão no popup.
-- Etapas Information e Diversity. O aceite da privacidade da vaga e o envio do formulário ficam de fora.
+- Etapas Information e Diversity, inclusive o currículo PDF ou DOCX salvo no perfil. O aceite da privacidade da vaga e o envio do formulário ficam de fora.
 
-## Como usar
+## Como instalar
+
+1. Abra a [ficha na Chrome Web Store](https://chromewebstore.google.com/detail/inhire-autofill/mfhnebhmjainjpakfjbhhmjikngkigkp) e instale a extensão.
+2. Abra as opções da extensão, preencha o perfil e confirme o aviso de dados locais.
+3. Abra uma vaga em `https://*.inhire.app` e clique em preencher.
+4. Confira os campos antes de enviar a candidatura. A extensão não envia o formulário.
+
+## Uso local e desenvolvimento
 
 1. Em `chrome://extensions`, ativar o modo do desenvolvedor.
 2. Carregar sem compactação e escolher esta pasta.
-3. Abrir as opções da extensão, preencher o perfil e confirmar o aviso de dados locais.
-4. Abrir uma vaga em `https://*.inhire.app` e clicar em preencher.
-5. Conferir os campos antes de enviar a candidatura. A extensão não envia o formulário.
+3. Seguir os mesmos passos de perfil e preenchimento acima.
 
 ## Privacidade
 
-O perfil fica em `chrome.storage.local`. A extensão não envia esses dados a um servidor. O cadastro só salva depois da confirmação de que nada é enviado a um servidor. O texto público está em [privacy.html](privacy.html).
+O perfil fica em `chrome.storage.local`. A extensão não envia esses dados a um servidor. O cadastro só salva depois da confirmação de que nada é enviado a um servidor. O texto público está em [privacy.html](privacy.html) e em [https://inhire-autofill.vercel.app/privacy.html](https://inhire-autofill.vercel.app/privacy.html).
 
 ## Chrome Web Store
 
-Ainda não publicada. O print de 1280×800 está em [store/screenshot-como-funciona.jpg](store/screenshot-como-funciona.jpg). O texto da política está em [privacy.html](privacy.html) e vai para o site da Jeditech.
+Publicada. ID `mfhnebhmjainjpakfjbhhmjikngkigkp`. O print de 1280×800 está em [store/screenshot-como-funciona.jpg](store/screenshot-como-funciona.jpg). O texto para atualizar a ficha está em [store/chrome-web-store-listing.md](store/chrome-web-store-listing.md).
 
 ![Cadastro do perfil e o preenchimento na vaga](store/screenshot-como-funciona.jpg)
 
@@ -42,7 +47,9 @@ Ainda não publicada. O print de 1280×800 está em [store/screenshot-como-funci
 | [docs/BACKLOG.md](docs/BACKLOG.md) | O que ainda está aberto |
 | [docs/WORKFLOW.md](docs/WORKFLOW.md) | Branch, pull request e o que atualizar antes do merge |
 | [docs/SEO.md](docs/SEO.md) | O que do checklist de Product SEO se aplica a este produto |
+| [docs/features/site-landing.md](docs/features/site-landing.md) | Site público da extensão |
 | [privacy.html](privacy.html) | Política de privacidade |
+| [index.html](index.html) | Página inicial do site |
 
 ## Repositório
 

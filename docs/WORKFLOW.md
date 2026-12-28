@@ -27,7 +27,7 @@ Bugfix, ajuste de copy ou exploração não abrem PRD.
 
 ## Loja
 
-O item da Chrome Web Store ainda não está no ar. O print fica em `store/`. A política pública é `privacy.html`, hospedada no site da Jeditech. O ZIP de envio não entra no Git.
+O item da Chrome Web Store está no ar: [InHire Autofill](https://chromewebstore.google.com/detail/inhire-autofill/mfhnebhmjainjpakfjbhhmjikngkigkp), ID `mfhnebhmjainjpakfjbhhmjikngkigkp`. O print fica em `store/`. A política pública é `https://inhire-autofill.vercel.app/privacy.html`. O site da extensão é `https://inhire-autofill.vercel.app/`. O ZIP de envio não entra no Git. O texto para atualizar a ficha está em `store/chrome-web-store-listing.md`.
 
 ## Tokens
 
