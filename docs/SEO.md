@@ -1,27 +1,25 @@
 # Product SEO
 
-Checklist usado: [Checklist de Product SEO](https://pm3.com.br/blog/checklist-de-product-seo-para-seu-produto-digital/) (PM3). Nem todo item entra neste produto. A extensão não é uma página que o Google rastreia.
+Checklist usado: [Checklist de Product SEO](https://pm3.com.br/blog/checklist-de-product-seo-para-seu-produto-digital/) (PM3). Nem todo item entra neste produto. A extensão não é uma página que o Google rastreia. O site público é `https://inhire-autofill.vercel.app/`.
 
 ## Discovery
 
 | Pergunta | Resposta neste produto |
 | --- | --- |
-| Traz problema de indexação ou rastreamento? | Não na extensão. O único HTML público é `privacy.html`, e ele ainda não tem URL. |
-| Muda layout, URL ou conteúdo de um site nosso? | Não. O preenchimento acontece no formulário do InHire, que não é nosso. |
-| Muda tags de SEO? | Só quando a política for publicada. Hoje o arquivo já tem `lang`, título, um `h1` e `h2`. |
-| Dá para projetar ganho de visita ou receita? | Não. Não há Search Console nem página no ar. Inventar essa projeção sairia do escopo. |
-| Estudo de palavra-chave? | Não se aplica ao V0. A descoberta da extensão, quando existir, é a ficha da Chrome Web Store, não um cluster de busca orgânica. |
+| Traz problema de indexação ou rastreamento? | A extensão em si, não. O site tem `index.html` e `privacy.html` em URL pública. |
+| Muda layout, URL ou conteúdo de um site nosso? | Sim. A página inicial apresenta a extensão. A política continua em `/privacy.html`. O preenchimento segue no formulário do InHire, que não é nosso. |
+| Muda tags de SEO? | Sim. As duas páginas têm `lang="pt-BR"`, título, meta description, canonical e Open Graph com a URL pública. |
+| Dá para projetar ganho de visita ou receita? | Não. Não há Search Console com histórico. Inventar essa projeção sairia do escopo. |
+| Estudo de palavra-chave? | Não. A descoberta principal continua sendo a ficha da Chrome Web Store. O site cobre o nome do produto e o que ele preenche. |
 
-## O que fica para a validação da política pública
+## Site público
 
-Quando `privacy.html` estiver no site da Jeditech:
-
-- Conferir `index,follow` ou `noindex`, conforme a página deva aparecer na busca.
-- Publicar a tag canonical com a URL final.
-- Manter um único `h1` e a meta description já escrita no arquivo.
-- Não há imagem, dado estruturado de preço ou FAQ, nem linkagem interna de site. Isso não entra numa política curta.
-- A página é HTML estático, com viewport e largura máxima de 640px.
+- Home: `https://inhire-autofill.vercel.app/`
+- Política: `https://inhire-autofill.vercel.app/privacy.html`
+- As duas páginas usam `index,follow`, um único `h1`, viewport e HTML estático.
+- A home aponta para a ficha da loja, a política e o repositório.
+- Não há dado estruturado de preço ou FAQ.
 
 ## Chrome Web Store
 
-A loja não usa este checklist. A ficha ainda não está no ar. O print de 1280×800 está em `store/screenshot-como-funciona.jpg`, e o backlog marca a hospedagem de `privacy.html`. A descrição do manifesto acompanha o escopo: Information e Diversity, perfil neste Chrome.
+A ficha está no ar: [InHire Autofill](https://chromewebstore.google.com/detail/inhire-autofill/mfhnebhmjainjpakfjbhhmjikngkigkp), ID `mfhnebhmjainjpakfjbhhmjikngkigkp`, v0.2.3 desde 02/10/2026. O print de 1280×800 está em `store/screenshot-como-funciona.jpg`. O texto para atualizar a descrição da ficha está em `store/chrome-web-store-listing.md`. A descrição do manifesto acompanha o escopo: Information e Diversity, perfil neste Chrome.

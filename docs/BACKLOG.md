@@ -4,9 +4,7 @@ Pendência aberta bloqueia o merge na `main` quando o PR diz que vai resolvê-la
 
 ## Aberto
 
-- [ ] Conferir na vaga real se o botão flutuante e o popup preenchem as etapas Information e Diversity.
-- [ ] Publicar na Chrome Web Store. Falta hospedar `privacy.html` no site da Jeditech e enviar o item.
-- [ ] Fazer o site da extensão no Vercel `rdb2/inhire-autofill`, ligado ao GitHub `renatobassi/inhire-autofill` na `main`.
+- [ ] Conferir na vaga real, no Chrome, se o botão flutuante e o popup preenchem as etapas Information e Diversity. A estrutura pública do formulário foi conferida em 2026-12-28; o clique da extensão ainda depende desse teste manual.
 
 ## Resolvido
 
@@ -19,3 +17,5 @@ Pendência aberta bloqueia o merge na `main` quando o PR diz que vai resolvê-la
 - [x] Anexar de novo o currículo salvo no perfil. (2026-09-25)
 - [x] Separar o cadastro em Informações e Diversidade e preencher não brasileiro, modelo da vaga, indicação, identidade de gênero, orientação sexual e cor ou raça. (2026-09-29)
 - [x] Preencher a identidade de gênero no menu da própria pergunta. (2026-09-29)
+- [x] Publicar na Chrome Web Store. Item `mfhnebhmjainjpakfjbhhmjikngkigkp`, v0.2.3, 02/10/2026. Política em `https://inhire-autofill.vercel.app/privacy.html`. (2026-10-02)
+- [x] Site da extensão no Vercel, com `index.html` e `privacy.html` em `https://inhire-autofill.vercel.app/`. (2026-12-28)

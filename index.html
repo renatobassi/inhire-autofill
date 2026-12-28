@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InHire Autofill — preenche Information e Diversity no InHire</title>
+    <meta
+      name="description"
+      content="Extensão Chrome que guarda o perfil neste navegador e preenche as etapas Information e Diversity das vagas em inhire.app, inclusive o currículo PDF ou DOCX. Os dados ficam em chrome.storage.local e não vão a um servidor."
+    />
+    <link rel="canonical" href="https://inhire-autofill.vercel.app/" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="InHire Autofill" />
+    <meta property="og:title" content="InHire Autofill — preenche Information e Diversity no InHire" />
+    <meta
+      property="og:description"
+      content="Um clique preenche as etapas Information e Diversity no InHire. O perfil e o currículo ficam neste Chrome."
+    />
+    <meta property="og:url" content="https://inhire-autofill.vercel.app/" />
+    <meta property="og:image" content="https://inhire-autofill.vercel.app/store/screenshot-como-funciona.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="InHire Autofill — preenche Information e Diversity no InHire" />
+    <meta
+      name="twitter:description"
+      content="Um clique preenche as etapas Information e Diversity no InHire. O perfil e o currículo ficam neste Chrome."
+    />
+    <meta name="twitter:image" content="https://inhire-autofill.vercel.app/store/screenshot-como-funciona.jpg" />
+    <link rel="icon" href="icons/icon48.png" />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #14221f;
+        --muted: #5d726e;
+        --teal: #0f766e;
+        --teal-dark: #0b5c56;
+        --line: #c5d5d1;
+        --page: #f7faf9;
+        --card: #fff;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, sans-serif;
+        background: var(--page);
+        color: var(--ink);
+        line-height: 1.5;
+      }
+      a { color: var(--teal); }
+      header, main, footer { width: min(960px, calc(100% - 40px)); margin: 0 auto; }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 20px 0;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: inherit;
+        text-decoration: none;
+        font-weight: 700;
+      }
+      .brand img { width: 32px; height: 32px; }
+      nav { display: flex; gap: 16px; font-size: 14px; }
+      nav a { text-decoration: none; }
+      .hero { padding: 24px 0 40px; }
+      h1 { margin: 0 0 12px; font-size: clamp(28px, 5vw, 42px); line-height: 1.15; }
+      .lead { margin: 0 0 24px; max-width: 640px; color: var(--muted); font-size: 18px; }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+      .btn {
+        display: inline-block;
+        border-radius: 8px;
+        padding: 12px 16px;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .btn-primary { background: var(--teal); color: #fff; }
+      .btn-primary:hover { background: var(--teal-dark); }
+      .btn-secondary { background: var(--card); color: var(--teal); border: 1px solid var(--teal); }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin: 8px 0 40px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 20px;
+      }
+      h2 { margin: 0 0 16px; font-size: 24px; }
+      h3 { margin: 0 0 8px; font-size: 18px; }
+      .card p, .privacy p { margin: 0; color: var(--muted); }
+      .preview { margin: 0 0 40px; }
+      .preview img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: #e8f0ed;
+      }
+      .privacy { margin: 0 0 40px; }
+      footer {
+        padding: 24px 0 40px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+      footer p { margin: 0 0 8px; }
+      @media (max-width: 760px) {
+        header { flex-direction: column; align-items: flex-start; }
+        .grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">
+        <img src="icons/icon48.png" width="32" height="32" alt="" />
+        InHire Autofill
+      </a>
+      <nav>
+        <a href="privacy.html">Privacidade</a>
+        <a href="https://github.com/renatobassi/inhire-autofill">GitHub</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Preencha Information e Diversity no InHire com um clique</h1>
+        <p class="lead">
+          A extensão guarda o seu perfil neste Chrome e preenche as etapas Information e Diversity
+          das vagas em <strong>*.inhire.app</strong> quando você pede. Ela anexa o currículo PDF ou DOCX
+          salvo no perfil, só age no clique e não envia o formulário.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/inhire-autofill/mfhnebhmjainjpakfjbhhmjikngkigkp">Instalar na Chrome Web Store</a>
+          <a class="btn btn-secondary" href="privacy.html">Ler a política de privacidade</a>
+        </div>
+      </section>
+
+      <section class="grid" aria-label="O que a extensão faz">
+        <article class="card">
+          <h3>Information e Diversity</h3>
+          <p>Nome, documento, e-mail, LinkedIn, telefone, país, cidade, currículo, pretensão, contrato, indicação e as respostas de diversidade, quando a vaga mostra esses campos.</p>
+        </article>
+        <article class="card">
+          <h3>Currículo no perfil</h3>
+          <p>Você escolhe um PDF ou DOCX de até 6 MB uma vez. No clique, a extensão entrega o arquivo ao anexo da própria vaga.</p>
+        </article>
+        <article class="card">
+          <h3>Você revisa e envia</h3>
+          <p>O preenchimento começa no botão da página ou no popup. A extensão não marca o aceite da vaga e não envia a candidatura.</p>
+        </article>
+      </section>
+
+      <section class="preview">
+        <h2>Como funciona</h2>
+        <img
+          src="store/screenshot-como-funciona.jpg"
+          width="1280"
+          height="800"
+          alt="Cadastro do perfil e o preenchimento da etapa Information numa vaga do InHire"
+        />
+      </section>
+
+      <section class="privacy card">
+        <h2>Privacidade local</h2>
+        <p>
+          O perfil fica 100% neste navegador, em <code>chrome.storage.local</code>. Não há servidor,
+          conta nem envio dos dados ao autor da extensão. O cadastro só salva depois que você confirma
+          isso. O texto completo está na <a href="privacy.html">política de privacidade</a>.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <p>InHire Autofill é uma extensão independente. InHire é produto de terceiro.</p>
+      <p>
+        <a href="https://chromewebstore.google.com/detail/inhire-autofill/mfhnebhmjainjpakfjbhhmjikngkigkp">Chrome Web Store</a>
+        ·
+        <a href="privacy.html">Privacidade</a>
+        ·
+        <a href="https://github.com/renatobassi/inhire-autofill">Repositório</a>
+      </p>
+    </footer>
+  </body>
+</html>
