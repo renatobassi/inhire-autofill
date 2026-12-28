@@ -16,7 +16,7 @@ Há dois disparos, para comparar: botão flutuante na página e botão no popup.
 
 O país de origem é o código, por exemplo `BR`. O preenchimento só escolhe esse país quando a vaga deixa o campo vazio. O país do telefone fica como a vaga já abre. A cidade é o nome, por exemplo `São Paulo`. No Brasil a página abre a lista de cidades depois do país, e o preenchimento escolhe a mais curta que começa com esse nome. No cadastro, o CPF usa a máscara `000.000.000-00` e a pretensão usa `R$ 15.000,00`. O preenchimento manda esses textos já mascarados. O currículo é um PDF ou DOCX de até 6 MB, escolhido uma vez no cadastro. O aviso dos botões mostra só quantos campos foram preenchidos. "Não pertenço a nenhum grupo" e "Prefiro não responder" substituem os outros grupos. O aceite da privacidade da vaga não entra.
 
-O cadastro só grava o perfil depois que a pessoa marca que ele fica neste Chrome e não é enviado a um servidor. A página de opções aponta para `privacy.html`.
+O cadastro só grava o perfil depois que a pessoa marca que ele fica neste Chrome e não é enviado a um servidor. Ao salvar, o perfil registra `consentVersion` (`2026-12-28`) e `consentAt`. Perfis já salvos continuam válidos. Nas opções, o botão **Apagar perfil** pede confirmação e remove o perfil deste Chrome. A página de opções aponta para `privacy.html`.
 
 ## Fora do V0
 
@@ -48,6 +48,7 @@ O cadastro só grava o perfil depois que a pessoa marca que ele fica neste Chrom
 | Information | Cobre os campos que se repetem em toda vaga. |
 | Diversity | Cobre os grupos e a candidatura como pessoa com deficiência. |
 | Política em `privacy.html` | Texto único para as opções e para a ficha da loja. |
+| Apagar perfil | Exclui na hora os dados locais, depois de confirmação. |
 
 ## Requisitos
 
@@ -55,7 +56,7 @@ Técnicos: Manifest V3, perfil em `chrome.storage.local`, conteúdo só em `http
 
 Usabilidade: o preenchimento só começa no clique. O aviso mostra a quantidade preenchida. CPF e pretensão já saem mascarados. País de origem só entra se a vaga deixar o campo vazio.
 
-Suporte: não há conta nem canal de atendimento. A pessoa confere os campos antes de enviar. Dúvida de escopo se resolve neste arquivo e no backlog.
+Suporte: não há conta. Pedido de privacidade vai para `renatodbassi@gmail.com`, o e-mail da ficha na loja. A pessoa confere os campos antes de enviar. Dúvida de escopo se resolve neste arquivo e no backlog. O plano de incidente está em [SECURITY.md](SECURITY.md).
 
 ## Fluxo
 
@@ -92,6 +93,7 @@ O V0 foi definido e implementado em 24 e 25 de setembro de 2026. A extensão foi
 | 2026-09-25 | Diversity entra no perfil. O aceite da privacidade e o envio continuam de fora. |
 | 2026-09-29 | O cadastro fica em duas abas. Entram não brasileiro, modelo da vaga, indicação, identidade de gênero, orientação sexual e cor ou raça. O aceite da privacidade continua de fora. |
 | 2026-09-29 | Cada lista da Diversity é escolhida no menu da própria pergunta. A identidade de gênero entra junto com as outras. |
+| 2026-12-28 | O cadastro grava `consentVersion` e `consentAt`. O botão Apagar perfil remove os dados locais. A troca do currículo entre scripts da página usa a origem da vaga. |
 
 ## Histórico
 
@@ -112,3 +114,4 @@ O V0 foi definido e implementado em 24 e 25 de setembro de 2026. A extensão foi
 | 2026-09-29 | A identidade de gênero passa a ser escolhida no menu que a pergunta abre, sem usar a busca de outro campo. |
 | 2026-10-02 | Extensão publicada na Chrome Web Store, v0.2.3. Política em `https://inhire-autofill.vercel.app/privacy.html`. |
 | 2026-12-28 | Site público com página inicial em `index.html`. |
+| 2026-12-28 | Endurecimento de LGPD e segurança: origem no `postMessage`, exclusão do perfil, consentimento versionado, política atualizada e plano de incidente. |

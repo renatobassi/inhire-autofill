@@ -19,3 +19,4 @@ Pendência aberta bloqueia o merge na `main` quando o PR diz que vai resolvê-la
 - [x] Preencher a identidade de gênero no menu da própria pergunta. (2026-09-29)
 - [x] Publicar na Chrome Web Store. Item `mfhnebhmjainjpakfjbhhmjikngkigkp`, v0.2.3, 02/10/2026. Política em `https://inhire-autofill.vercel.app/privacy.html`. (2026-10-02)
 - [x] Site da extensão no Vercel, com `index.html` e `privacy.html` em `https://inhire-autofill.vercel.app/`. (2026-12-28)
+- [x] Endurecimento de LGPD e segurança: origem no `postMessage`, botão Apagar perfil, `consentVersion`/`consentAt`, política atualizada e `docs/SECURITY.md`. (2026-12-28)
